@@ -1,15 +1,22 @@
 # u.software organization profile
 
-The public organization profile for [udotsoftware](https://github.com/udotsoftware). Edit `profile/README.md` to update the organization overview.
+This repository publishes the [udotsoftware organization profile](https://github.com/udotsoftware).
 
-## Content and artwork
+`profile/README.md` is generated from the deployed [u.software portfolio Markdown](https://u.software/index.md). It shares the website's project order, descriptions, taglines, dates, stats, and links,  Logos are linked from the website so asset changes do not require copied images here. Historical images in `profile/assets/` are no longer used by the generated profile.
 
-Descriptions, established dates, and original logos were taken from [u.software](https://u.software) on September 25, 2026. Product order matches the website. tx.taxi has no established date on the site, so none is inferred here.
+## Updating the profile
 
-Logo copies use a white background and proportional sizing for legibility in both GitHub themes.
+1. Edit the shared portfolio records in `udotsoftware/usoftware-landing` and deploy the website.
+2. Run **Sync website profile** in this repository's Actions tab. It also runs hourly at minute 17 as a fallback; GitHub may delay scheduled runs.
+3. Verify the workflow succeeded and `profile/README.md` equals https://u.software/index.md.
 
-- uSwap: https://u.software/assets/projects/uswap-wordmark.png
-- uNode: https://u.software/assets/projects/unode-wordmark.png
-- Reusable.email: https://u.software/assets/projects/reusable-email-wordmark.png
-- Discord.dog: https://u.software/assets/projects/discord-dog-wordmark-black.png
-- tx.taxi: https://u.software/assets/projects/tx-taxi-wordmark-black.png
+The workflow uses this repository's built-in `GITHUB_TOKEN` with contents-write permission. It fetches only the public Markdown export, validates it, and commits only when content changed. Failed downloads or validation leave the existing profile intact. No private repository access or extra secrets are required.
+
+For a local update, download the published export, then run:
+
+```sh
+curl --fail --show-error --silent https://u.software/index.md -o /tmp/usoftware-portfolio.md
+python3 scripts/sync-profile.py /tmp/usoftware-portfolio.md
+```
+
+See [AGENTS.md](AGENTS.md) for maintenance rules. Do not manually edit the generated profile.

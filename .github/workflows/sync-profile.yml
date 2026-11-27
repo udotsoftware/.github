@@ -1,0 +1,37 @@
+name: Sync website profile
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-website-profile
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out organization profile
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Fetch deployed portfolio
+        run: |
+          curl --fail --show-error --silent --retry 3 --max-time 60 --proto '=https' -H 'Cache-Control: no-cache' https://u.software/index.md -o "$RUNNER_TEMP/portfolio.md"
+      - name: Update generated profile
+        run: python3 scripts/sync-profile.py "$RUNNER_TEMP/portfolio.md"
+      - name: Commit updated profile
+        run: |
+          if git diff --quiet -- profile/README.md; then
+            echo 'Profile already matches the deployed website.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add profile/README.md
+          git commit -m 'Sync organization profile from u.software'
+          git push
