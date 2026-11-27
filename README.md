@@ -2,7 +2,7 @@
 
 This repository publishes the [udotsoftware organization profile](https://github.com/udotsoftware).
 
-`profile/README.md` is generated from the deployed [u.software portfolio Markdown](https://u.software/index.md). It shares the website's project order, descriptions, taglines, dates, stats, and links,  Logos are linked from the website so asset changes do not require copied images here. Historical images in `profile/assets/` are no longer used by the generated profile.
+`profile/README.md` is generated from the deployed [u.software portfolio Markdown](https://u.software/index.md). It shares the website's project order, descriptions, taglines, dates, stats, and links. Logos are linked from the website so asset changes do not require copied images here. Historical images in `profile/assets/` are no longer used by the generated profile.
 
 ## Updating the profile
 

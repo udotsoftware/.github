@@ -10,9 +10,9 @@ u.software builds products that make the internet easier to use. From moving val
 
 ## Projects
 
-### uSwap
+### [uSwap](https://u.software/uswap/)
 
-<a href="https://uswap.net/"><img src="https://u.software/assets/projects/uswap-wordmark.png" alt="uSwap" width="280"></a>
+<a href="https://u.software/uswap/"><img src="https://u.software/assets/projects/uswap-wordmark.png" alt="uSwap" width="280"></a>
 
 **The universal swap protocol.** · *Established in 2024*
 
@@ -26,9 +26,9 @@ uSwap is built around a simple idea: anything in, anything out. One swap interfa
 
 ---
 
-### tx.taxi
+### [tx.taxi](https://u.software/tx-taxi/)
 
-<a href="https://tx.taxi/"><img src="https://u.software/assets/projects/tx-taxi-wordmark-black.png" alt="tx.taxi" width="280"></a>
+<a href="https://u.software/tx-taxi/"><img src="https://u.software/assets/projects/tx-taxi-wordmark-black.png" alt="tx.taxi" width="280"></a>
 
 **Your taxi to every blockchain.** · *Established in 2026*
 
@@ -42,9 +42,9 @@ tx.taxi takes the open-source mempool project multichain—one fork per blockcha
 
 ---
 
-### reusable.email
+### [reusable.email](https://u.software/reusable-email/)
 
-<a href="https://reusable.email/"><img src="https://u.software/assets/projects/reusable-email-wordmark.png" alt="reusable.email" width="280"></a>
+<a href="https://u.software/reusable-email/"><img src="https://u.software/assets/projects/reusable-email-wordmark.png" alt="reusable.email" width="280"></a>
 
 **It's like your spam folder, but better.** · *Established in 2023*
 
@@ -58,9 +58,9 @@ reusable.email is a temp-mail service with a twist—Inboxes can be reused, shar
 
 ---
 
-### Discord.dog
+### [Discord.dog](https://u.software/discord-dog/)
 
-<a href="https://discord.dog/"><img src="https://u.software/assets/projects/discord-dog-wordmark-black.png" alt="Discord.dog" width="280"></a>
+<a href="https://u.software/discord-dog/"><img src="https://u.software/assets/projects/discord-dog-wordmark-black.png" alt="Discord.dog" width="280"></a>
 
 **See Discord, without Discord.** · *Established in 2022*
 
@@ -74,9 +74,9 @@ discord.dog brings Discord profiles and communities to the open web—with share
 
 ---
 
-### uRouter
+### [uRouter](https://u.software/urouter/)
 
-<a href="https://urouter.net/"><img src="https://u.software/assets/projects/urouter-wordmark.svg" alt="uRouter" width="280"></a>
+<a href="https://u.software/urouter/"><img src="https://u.software/assets/projects/urouter-wordmark.svg" alt="uRouter" width="280"></a>
 
 **The universal market for AI inference.** · *Established in 2026*
 
@@ -89,9 +89,9 @@ uRouter taps into the open market to make AI models up to 99.9% cheaper than ret
 
 ---
 
-### uCaptcha
+### [uCaptcha](https://u.software/ucaptcha/)
 
-<a href="https://ucaptcha.net/"><img src="https://u.software/assets/projects/ucaptcha-wordmark-black.png" alt="uCaptcha" width="280"></a>
+<a href="https://u.software/ucaptcha/"><img src="https://u.software/assets/projects/ucaptcha-wordmark-black.png" alt="uCaptcha" width="280"></a>
 
 **The universal CAPTCHA solver API.** · *Established in 2026*
 
@@ -105,9 +105,9 @@ uCaptcha brings CAPTCHA solving providers together behind one API. Route request
 
 ---
 
-### tld.wiki
+### [tld.wiki](https://u.software/tld-wiki/)
 
-<a href="https://tld.wiki/"><img src="https://u.software/assets/projects/tld-wiki-wordmark-tight.svg" alt="tld.wiki" width="280"></a>
+<a href="https://u.software/tld-wiki/"><img src="https://u.software/assets/projects/tld-wiki-wordmark-tight.svg" alt="tld.wiki" width="280"></a>
 
 **The wiki for top-level domains.** · *Established in 2026*
 
@@ -120,9 +120,9 @@ tld.wiki puts domain research in one place. Compare registration, renewal, and t
 
 ---
 
-### uNode
+### [uNode](https://u.software/unode/)
 
-<a href="https://unode.net/"><img src="https://u.software/assets/projects/unode-wordmark.png" alt="uNode" width="280"></a>
+<a href="https://u.software/unode/"><img src="https://u.software/assets/projects/unode-wordmark.png" alt="uNode" width="280"></a>
 
 **The universal home for software.** · *Established in 2026*
 
