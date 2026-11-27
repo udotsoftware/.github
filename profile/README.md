@@ -85,7 +85,7 @@ uRouter taps into the open market to make AI models up to 99.9% cheaper than ret
 - **~$9,000** Average Monthly Savings
 - **341** Registered Users
 
-[uRouter.net](https://urouter.net/) · [Developer Home](https://urouter.net/developer) · [API Docs](https://urouter.net/developer/api-docs)
+[uRouter.net](https://urouter.net/) · [Developer Home](https://urouter.net/developer) · [API Docs](https://urouter.net/developer/api-docs) · [Telegram Channel](https://t.me/uRouterInference) · [Discord Server](https://discord.gg/uRouter) · [GitHub Organization](https://github.com/uRouter)
 
 ---
 
