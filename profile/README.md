@@ -51,7 +51,7 @@ tx.taxi takes the open-source mempool project multichain—one fork per blockcha
 reusable.email is a temp-mail service with a twist—Inboxes can be reused, shared, and fully customized. Built with agents & developers at its core, reusable.email gives you total control over your inbox—no fuss, no sign-up required, no expiration, just seamless email on your terms.
 
 - **~42k** Monthly Unique Visitors
-- **~15M** Emails Received
+- **15M+** Emails Received
 - **600k+** Inboxes Created
 
 [Reusable.email](https://reusable.email) · [For AI Agents](https://reusable.email/temp-mail-for-ai-agents) · [Telegram Channel](https://t.me/reusable) · [GitHub Organization](https://github.com/Reusable-email)
