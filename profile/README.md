@@ -22,7 +22,7 @@ u.software LLC · 8 The Green #19813, Dover, DE 19901
 
 **The universal swap protocol.** · *Established in 2024*
 
-uSwap is built around a simple idea: anything in, anything out. One swap interface for everything of value: crypto, cash, gift cards, reloadable cards, VPS hosting and much more. Our engine handles routing, settlement, and recovery across providers—for users, agents via MCP, and businesses via API.
+uSwap is built around a simple idea: anything in, anything out. One application for everything of value: crypto, cash, gift cards, reloadable cards, VPS hosting and much more. Deposit addresses act as persistent inboxes. Send anything at any time, and our engine handles routing, settlement, and recovery across providers—for users, agents via MCP, and businesses via API.
 
 - **7,750+** Successful Swaps
 - **$5M+** Lifetime Volume
