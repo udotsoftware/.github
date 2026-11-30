@@ -146,7 +146,7 @@ Products inspired by users' needs, designed to work together, and delivered wher
 
 ### Participatory Design
 
-Our products evolve through direct user feedback. We stay in close contact with users about the friction they experience, using their feedback to improve the experience for everyone—from tiny UI changes to, occasionally, creating an entirely new product to iterate on.
+Our products evolve through direct user feedback. We ask our users constantly about friction they experience, using their feedback to improve the experience for everyone—from tiny UI changes to, occasionally, creating an entirely new product to iterate on.
 
 ### Composable Architecture
 
