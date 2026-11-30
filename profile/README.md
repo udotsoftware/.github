@@ -6,9 +6,9 @@
 
 ~11M Combined Monthly Visits · ~640k Combined Monthly Visitors
 
-All metrics last updated Nov 29, 2026.
+Metrics last updated: Nov 29, 2026.
 
-u.software started as a development agency. Today, we build and operate products that serve more than just our clients. From moving value to deploying servers and creating inboxes, we make everyday tasks simpler and more beautiful.
+Founded in 2022, u.software began as a development agency. Today, we apply our years of experience building for others to our own ecosystem of products. Our goal is to make everyday tasks beautiful for humans and simpler for developers and their agents.
 
 [Website](https://u.software/) · [Email the founder](mailto:luke@u.software) · [Chat on Telegram](https://t.me/hiss)
 
