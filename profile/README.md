@@ -6,8 +6,6 @@
 
 ~11M Combined Monthly Visits · ~640k Combined Monthly Visitors
 
-Metrics last updated: Nov 29, 2026.
-
 Founded in 2022, u.software began as a development agency. Today, we apply our years of experience building for others to our own ecosystem of products. Our goal is to make everyday tasks beautiful for humans and simpler for developers and their agents.
 
 [Website](https://u.software/) · [Email the founder](mailto:luke@u.software) · [Chat on Telegram](https://t.me/hiss)
@@ -40,9 +38,9 @@ uSwap is built around a simple idea: anything in, anything out. One application 
 
 reusable.email is a temp-mail service with a twist—Inboxes can be reused, shared, and fully customized. Built with agents & developers at its core, reusable.email gives you total control over your inbox—no fuss, no sign-up required, no expiration, just seamless email on your terms.
 
-- **725k+** Inboxes Created
+- **725k+** Registered Inboxes
 - **15M+** Emails Received
-- **~430k** Monthly Emails Received
+- **~430k** Received Every Month
 
 [Reusable.email](https://reusable.email) · [For Agents](https://reusable.email/temp-mail-for-ai-agents) · [Telegram Channel](https://t.me/reusable) · [GitHub Organization](https://github.com/Reusable-email)
 
