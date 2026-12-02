@@ -86,7 +86,7 @@ discord.dog brings Discord profiles and communities to the open web—with share
 
 uRouter taps into the open market to make AI models up to 99.9% cheaper than retail. Chat with models in one place, compare live pricing, or connect apps and coding agents through an OpenAI-compatible API. Start chatting without an account, then add API credit with crypto or Stripe.
 
-- **$11k+** Total Saved
+- **~$15k** Saved Monthly
 - **1,100+** Registered Users
 
 [uRouter.net](https://urouter.net/) · [For Developers](https://urouter.net/developer) · [Telegram Channel](https://t.me/uRouterInference) · [Discord Server](https://discord.gg/uRouter) · [GitHub Organization](https://github.com/uRouter)
@@ -136,11 +136,11 @@ uNode gives humans, resellers, and AI agents access to usage-based VPS hosting i
 
 [uNode.net](https://unode.net) · [Open Console](https://console.unode.net) · [Telegram Channel](https://t.me/unodehosting) · [GitHub Organization](https://github.com/uNodeHosting)
 
-## Core Thesis
+## OUR THESIS
 
 ### What makes our software unified.
 
-Products inspired by users' needs, designed to work together, and delivered wherever needed.
+Products inspired by users' needs, designed to work together, and delivered when they're actually needed.
 
 ### Participatory Design
 
