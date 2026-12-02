@@ -6,7 +6,7 @@
 
 ~11M Combined Monthly Visits · ~640k Combined Monthly Visitors
 
-Founded in 2022, u.software began as a development agency. Today, we apply our years of experience building for others to our own ecosystem of products. Our goal is to make everyday tasks beautiful for humans and simpler for developers and their agents.
+Founded in 2022, u.software began as a development agency. Today, we apply years of experience building for clients to our own ecosystem of products. Our goal is to remove friction, making digital systems easier to use for humans, developers and agents.
 
 [Website](https://u.software/) · [Email the founder](mailto:luke@u.software) · [Chat on Telegram](https://t.me/hiss)
 
